@@ -79,7 +79,7 @@ export default function RootLayout({
         <div className="flex min-h-screen flex-col bg-background text-foreground">
           <header className="w-full bg-navy text-white border-b-[3px] border-gold">
             <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
-              <div className="flex items-center gap-6">
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
                 <Link
                   href="/"
                   className="text-[11px] font-bold tracking-[0.28em] sm:text-xs text-white transition-colors hover:text-gold-soft"
@@ -87,7 +87,7 @@ export default function RootLayout({
                 >
                   {DIRECTORY_BRAND_NAME}
                 </Link>
-                <nav className="flex items-center gap-4" aria-label="Main navigation">
+                <nav className="flex flex-wrap items-center gap-x-4 gap-y-2" aria-label="Main navigation">
                   <Link
                     href="/"
                     className="text-xs font-medium text-white/90 transition-colors hover:text-gold-soft"
@@ -105,6 +105,12 @@ export default function RootLayout({
                     className="text-xs font-medium text-white/90 transition-colors hover:text-gold-soft"
                   >
                     Contact
+                  </Link>
+                  <Link
+                    href="/claim"
+                    className="inline-flex items-center rounded-full border-2 border-gold px-4 py-1.5 text-xs font-semibold text-white transition hover:bg-white/10"
+                  >
+                    Add or Edit Your Listing
                   </Link>
                   <Link
                     href="/advertise"
@@ -139,6 +145,9 @@ export default function RootLayout({
                 </Link>
                 <Link href="/directory" className="hover:text-gold">
                   Full Directory
+                </Link>
+                <Link href="/claim" className="hover:text-gold">
+                  Add or Edit Your Listing
                 </Link>
                 <Link href="/privacy" className="hover:text-gold">
                   Privacy &amp; terms
