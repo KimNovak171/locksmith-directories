@@ -11361,6 +11361,18 @@
       "recommended": false
     },
     {
+      "name": "Prime Coast Locksmith",
+      "care_type": "Locksmith",
+      "address": "Huntington Beach, CA 92647 (mobile service, serving all of Orange County)",
+      "city": "Huntington Beach",
+      "state": "CA",
+      "phone": "+1 562-936-9462",
+      "website": "https://primecoastlocksmith.com",
+      "rating": 5.0,
+      "reviews": 16,
+      "recommended": true
+    },
+    {
       "name": "Golden Locks, Inc.",
       "care_type": "Locksmith",
       "address": "16371 Gothard St G, Huntington Beach, CA 92647",
